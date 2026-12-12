@@ -24,7 +24,6 @@
 - [입점 안내](https://dd.nolcool.com/for-business/) — 업소 등록 안내
 
 ## Venue Pages (152곳)
-- [안산돈텔마마나이트](https://dd.nolcool.com/venue/ansan-dontellmama/)
 - [안산히트나이트](https://dd.nolcool.com/venue/ansan-hit/)
 - [압구정클럽 캔디맨](https://dd.nolcool.com/venue/apgujeong-club-candyman/)
 - [압구정클럽 컬러](https://dd.nolcool.com/venue/apgujeong-club-color/)
@@ -51,7 +50,6 @@
 - [청담클럽 아르쥬](https://dd.nolcool.com/venue/cheongdam-club-arzhu/)
 - [청담H2O나이트](https://dd.nolcool.com/venue/cheongdam-h2o/)
 - [청주클럽 슈퍼문](https://dd.nolcool.com/venue/cheongju-club-supermoon/)
-- [청주돈텔마마나이트](https://dd.nolcool.com/venue/cheongju-dontellmama/)
 - [청주호박나이트](https://dd.nolcool.com/venue/cheongju-hobak/)
 - [대구바밤바나이트](https://dd.nolcool.com/venue/daegu-babamba/)
 - [대구한국관나이트](https://dd.nolcool.com/venue/daegu-hankukgwan/)
@@ -66,7 +64,6 @@
 - [대전원나이트](https://dd.nolcool.com/venue/daejeon-one/)
 - [대전설탕클럽](https://dd.nolcool.com/venue/daejeon-seoltang-club/)
 - [대전세븐나이트](https://dd.nolcool.com/venue/daejeon-seven/)
-- [답십리돈텔마마나이트](https://dd.nolcool.com/venue/dapsimni-dontellmama/)
 - [독산국빈관나이트](https://dd.nolcool.com/venue/doksan-gukbingwan/)
 - [강남클럽 아르떼](https://dd.nolcool.com/venue/gangnam-club-arte/)
 - [강남클럽 밤앤밤](https://dd.nolcool.com/venue/gangnam-club-bamnbam/)
