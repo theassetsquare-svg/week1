@@ -18,7 +18,7 @@ const PHONE = '010-3242-1504';
 const TEL = 'tel:01032421504';
 const LD_TEL = '+82-10-3242-1504';
 const ALT = `${NAME} · ${NICK} · ${PHONE}`;
-const BAR_TEXT = `📞 ${NAME} 예약담당 ${NICK} ${PHONE}`;
+const BAR_TEXT = PHONE; // 고정 바 = 번호만(대표님 2026-10-08 21:34 · config/autopilot.json 페이지규칙.고정전화바)
 const NOTICE = `이 페이지의 예약 연락처는 ${NAME} 예약담당 ${NICK}이 직접 낸 번호로, 업소 제공 정보를 그대로 실었습니다(확인일 2026-12-13). 현장 상황과 다를 수 있으니 방문 전에 확인이 필요합니다. 만 19세 미만은 출입할 수 없습니다.`;
 // PC(768px 이상)에서 global.css 가 has-phone 바를 max-width:360px(border-box · 좌우 24px)로 줄이는데, 바 글자는 18px 로 약 412px 라 넘친다.
 //   이 쪽만 PC 에서 상한을 푼다(바는 right:24px · width:auto 라 글자 폭만큼 넓어짐). 768px 아래는 global.css 그대로(최대 480px · 가운데).
