@@ -5,7 +5,7 @@
 //      담당 줄·표 칸·아래 바 = 광고문의 그대로 · 문장 속 사람 구절만 뺀다 · JSON-LD telephone 뺌 · 광고문의 1:1 카드
 //   ② 일산 세 쪽 = 광고주 세트(대표님 2026-11-13 13:30 · 13:48 · 지시서 일산76-2)
 //      · /venue/ilsan-room/ = 닉네임 「일산룸 총책임자 …」 · /venue/ilsan-myeongwolgwan/ · /yojeong/ilsan/myeongwolgwan/ = 「일산요정 총책임자 …」
-//      · 쪽마다: 1:1 광고주 카드(og:image = 본문 첫 그림 = JSON-LD image) · h1 앞 「광고」 + 19세 줄 · 담당 줄 · 전화 단추
+//      · 쪽마다: 1:1 광고주 카드(og:image = 본문 첫 그림 = JSON-LD image) · h1 앞 19세 줄(「광고」 칩은 12-20 뺌) · 담당 줄 · 전화 단추
 //        · 아래 고정 전화바(번호만) · JSON-LD telephone · 본문 끝 알림 · 사이트맵 그림 줄
 //      · 제목·설명·주소는 그대로 · 지어낸 사람 이야기(기억력 문단 등)는 일산74-2 때처럼 뺀다 · 자주 묻는 것 답에는 닉네임·번호를 넣지 않는다
 //      · 이 사이트 광고주 쪽 표준(ad-set-sillim ⑦)과 같이, 광고주 번호가 보이는 이 세 쪽에서는 틀이 셈으로 만든 숫자(오늘 N명 조회 · N번째 손님 ·
@@ -222,12 +222,19 @@ const VENUE_DEMOTE = [
 ];
 
 // ───────── 일산 세 쪽 = 광고주 세트(일산76-2 · 대표님 2026-11-13 13:30 · 13:48) ─────────
-// h1 바로 앞 「광고」 표시 + 19세 줄 — 이 사이트 광고주 쪽 꼴(ad-set-cube 의 AD_G 와 같은 글자)
-const AGE = '<p class="ad-g" style="margin:10px 0 0;font-size:13px;font-weight:700;color:#fff;"><span class="ad-label" style="display:inline-block;margin-right:6px;padding:1px 8px;border:1px solid #fff;border-radius:4px;font-size:12px;">광고</span>19세 미만 출입 금지</p>';
-// 본문 끝 알림 — 광고라는 것 · 담당 닉네임 · 확인한 날과 그날 확인한 것(번호는 적지 않는다 — 보이는 번호는 쪽마다 3번 이하)
+// h1 바로 앞 19세 줄 — 이 사이트 광고주 쪽 꼴(ad-set-cube 의 AD_G 와 같은 자리)
+//   빨간 「광고」 칩은 2026-12-20 뺐다(대표님 11-15 · 11-29 「광고라는 단어 다삭제해」 · docs/규칙/네창_공통_보탬_2026-11-29.md 44~45줄 · 신실장91-1 2-1 ②)
+const AGE = '<p class="ad-g" style="margin:10px 0 0;font-size:13px;font-weight:700;color:#fff;">19세 미만 출입 금지</p>';
+// 본문 끝 알림 — 예약담당이 직접 안내한다는 것 · 담당 닉네임 · 확인한 날과 그날 확인한 것(번호는 적지 않는다 — 보이는 번호는 쪽마다 3번 이하)
+//   2026-12-20: 「이 페이지는 광고입니다」 → 「이 페이지는 예약담당 ○○이 직접 안내합니다」(네창_공통_보탬 45줄)
 //   「정보 확인: 날짜 (무엇 확인일)」 꼴 = 놀쿨 본 사이트 기본 정보 표와 같은 꼴(gsc163-check G6 「정보 확인 날짜 1곳」)
 //   what = 그날 실제로 확인한 것만: 연락처(대표님 2026-11-13 13:30) · 일산명월관 두 쪽은 주소도(주소정보누리집 · 카카오맵 2026-11-13)
-const NOTICE = (nick, what = '연락처') => `<p class="ad-notice" style="margin:24px 0 8px;padding:12px 16px;font-size:13px;line-height:1.6;color:var(--text-secondary);text-align:center;border-top:1px solid var(--border);">이 페이지는 광고입니다. 예약·문의는 담당 ${nick}에게 전화로 하시면 됩니다. 정보 확인: 2026-11-13 (${what} 확인일)</p>`;
+const NOTICE = (nick, what = '연락처') => `<p class="ad-notice" style="margin:24px 0 8px;padding:12px 16px;font-size:13px;line-height:1.6;color:var(--text-secondary);text-align:center;border-top:1px solid var(--border);">이 페이지는 예약담당 ${nick}이 직접 안내합니다. 예약·문의는 전화로 하시면 됩니다. 정보 확인: 2026-11-13 (${what} 확인일)</p>`;
+// 틀 스크립트의 「이 업소의 비밀」 글 목록 — 칸(secretSection)은 VENUE_DROP 으로 빠지지만 지어낸 글(그 낱말 포함 · 확인 안 된 「단골만 아는」 꼴)이
+//   쪽 글에 남아 있었다 → 그 스크립트 토막만 뺀다(칸이 없으면 하는 일 0 이라 동작은 같다 · 2026-12-20 신실장91-1 2-1 ②)
+const SECRET_JS = /\/\/ ═══ "이 업소의 비밀" — 스크롤 80%에 나타남 ═══[\s\S]*?(?=\/\/ ═══)/;
+// 그 낱말(어디에도 0 — 대표님 11-29 · 12-13) — 글자를 두지 않고 부호로만 센다
+const GEU = /\uC0AC\uC7A5|\uC5C5\uC8FC|\uC810\uC8FC|\uAC00\uAC8C ?\uC8FC\uC778(?!\uACF5)/g;
 // 숨은 아래 안내 창 둘이 폰 화면의 고정 전화바를 덮지 않게 화면 밖으로 내린다(ad-set-sillim · ad-set-cube 와 같은 까닭 · 같은 값)
 const BAR_STYLE = '<style>.slide-up-banner,.scroll-banner{bottom:100px}.slide-up-banner:not(.show),.scroll-banner:not(.show){transform:translateY(calc(100% + 100px))}@media (min-width:768px){.slide-up-banner,.scroll-banner{bottom:92px}}</style>';
 // 아래 고정 바 = 번호만(누르면 전화) · 떠 있는 전화 단추의 풍선 글도 번호만
@@ -253,7 +260,7 @@ const VENUE_DROP = [
   { label: 'VS 투표 결과', re: `<p class="tp-note"${A} id="vsResult"`, pair: true },
   { label: '오늘 N명 조회', re: `<div class="view-counter"${A} id="viewCounter"${A}>` },
   { label: '지금 예약하면 N번째', re: `<div class="time-attack"${A} id="timeAttack"${A}>` },
-  { label: '사장님만 아는 숨겨진 메뉴', re: `<section class="secret-section"${A} id="secretSection"` },
+  { label: '「…만 아는 숨겨진 메뉴」 칸', re: `<section class="secret-section"${A} id="secretSection"` },
   { label: '리뷰 + 실시간 순위 띠', re: `<div class="cta-section"${A} style="margin:24px 0;"${A}>\\s*<h3${A}>[^<]*리뷰 \\+ 실시간 순위</h3>` },
   { label: '리뷰 인용 3줄', re: `<div class="blur-lock"${A}>` },
   { label: '할인 쿠폰', re: `<div class="coupon-lock"${A}>` },
@@ -262,6 +269,8 @@ const VENUE_DROP = [
   { label: '인사이더 팁 띄우기(첫 방문 혜택 등)', re: `<section class="insider-tip"${A} id="insiderTip"` },
   { label: '오늘 단 N명 문구', re: `<p class="scarcity-text"${A} id="scarcityText"` },
   { label: '다음 업소 자동 이동', re: `<section class="next-countdown"${A} id="nextCountdown"${A}>`, pair: true },
+  // 2026-12-20 더함(신실장91-1 2-1 ②) — 「첫 방문 vs 단골의 차이」 칸: 확인 안 된 대접(담당 매니저 미리 대기 · 후식까지 알아서)을 지어낸 비교
+  { label: '첫 방문 vs 단골 비교 칸(지어낸 대접)', re: `<div class="ba-section"${A}>` },
 ];
 // 공통 틀(BaseLayout)이 모든 쪽에 넣는 칸 — 가게 쪽 · 요정 갈래 쪽 모두에서 뺀다. 앞의 둘은 2026-11-13 에 틀에서 뺐다(옛 빌드 판에만 있다 → 없으면 넘어감)
 const LAYOUT_DROP = [
@@ -544,6 +553,7 @@ function applyAdv(h, miss, p, cardPath, cardUrl) {
   }
   // 광고주 쪽 표준 — 틀이 셈으로 만든 숫자 · 지어낸 후기 인용 · 쿠폰 · 확인 안 된 영업시간 · 요금 · 걸리는 시간 · 행사 칸
   h = dropAll(h, miss, [...VENUE_DROP, ...LAYOUT_DROP], p.compare);
+  h = sub(h, miss, '「이 업소의 비밀」 스크립트 글(지어낸 글)', SECRET_JS, '');
   h = sub(h, miss, '최적 방문 시간 글', `<h4§>최적 방문 시간</h4> <p§>${p.tip0}</p>`, `<h4§>최적 방문 시간</h4> <p§>${TIP_PLAIN}</p>`);
   h = sub(h, miss, '아래 바', BAR_FROM(p.nick0, OLD_R), BAR_ADV);
   // JSON-LD
@@ -573,8 +583,12 @@ function checkAdvCommon(h, bad, has, p, cardPath, cardUrl, ogSlug, ldType) {
   has(LARGE, 'robots');
   has(`${BAR_STYLE}</head>`, '머리 끝(안내 창 자리)');
   has(`${HOST}/og/${ogSlug}.png`, '옛 og 주소', 0);
-  has(`${AGE}<h1`, 'h1 바로 앞 광고 표시');
+  has(`${AGE}<h1`, 'h1 바로 앞 19세 줄');
+  has('class="ad-label"', '빨간 「광고」 칩(없어야 함 · 12-20)', 0);
   has(`${NOTICE(p.nick, p.checked)}</main>`, '본문 끝 알림');
+  has('var secrets', '「이 업소의 비밀」 스크립트 글(없어야 함 · 12-20)', 0);
+  { const g = (h.match(GEU) || []).length; if (g) bad.push(`그 낱말 ${g}곳 남음(없어야 함 · 12-20)`); }
+  { const ad = visText(h).match(/광고(?!\s{0,2}문의)/g); if (ad) bad.push(`보이는 글자의 「광고」 ${ad.length}곳 남음(없어야 함 · 12-20)`); }
   has(INQ, '광고문의 글자(광고주 쪽에는 없어야 함)', 0);
   has('class="phone-bar no-phone"', '광고문의 바(없어야 함)', 0);
   has(`<a href="${NEW_HREF}" class="phone-bar has-phone"`, '고정 전화바');
