@@ -441,7 +441,7 @@ export const nightsOther: Venue[] = [
  h1Title:'부산아시아드나이트 — 입구에 올림픽 토치 조형물. 계단식 좌석에서 무대를 내려다본다'
  },
  {
- id: 50, slug:'busan-mul', name:'부산물나이트', type:'night', typeName:'나이트',
+ id: 50, slug:'busan-mul', name:'부산물나이트', type:'night', typeName:'나이트', nickname:'백마', phone:'010-2221-1937',
  nickname:'', phone:'',
  region:'부산', regionSlug:'busan', address:'부산광역시',
  shortDesc:'댄스 플로어 한가운데 수조가 있다. 유리 위에서 춤추면 발밑에 물고기가 논다.',
