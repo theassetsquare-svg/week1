@@ -26,12 +26,12 @@ const urls = findHtmlFiles(distDir);
 const today = new Date().toISOString().split('T')[0];
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${urls.map(u => `  <url>
     <loc>${SITE_URL}${u}</loc>
     <lastmod>${today}</lastmod>
     <changefreq>${u === '/' ? 'daily' : 'weekly'}</changefreq>
-    <priority>${u === '/' ? '1.0' : u.includes('/venue/') ? '0.8' : '0.6'}</priority>
+    <priority>${u === '/' ? '1.0' : u.includes('/venue/') ? '0.8' : '0.6'}</priority>${u.startsWith('/venue/') && !['busan-hoppa-star','busan-hoppa-aura','busan-hoppa-ggantappiya','busan-hoppa-menz','geondae-hoppa-w','jangandong-hoppa-cube','gwangju-cheomdan-empa','haeundae-goguryeo','ilsan-myeongwolgwan','ilsan-room','ulsan-champion'].includes(u.split('/')[2]) ? `<image:image><image:loc>${SITE_URL}/og/${u.split('/')[2]}.png</image:loc></image:image>` : ''}
   </url>`).join('\n')}
 </urlset>`;
 

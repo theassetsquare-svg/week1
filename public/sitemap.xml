@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dd.nolcool.com/</loc>
     <lastmod>2026-04-05</lastmod>
@@ -107,895 +107,895 @@
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ansan-hit.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-club-candyman/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-club-candyman.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-club-color/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-club-color.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-club-dbridge/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-club-dbridge.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-club-hype/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-club-hype.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-club-intro/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-club-intro.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-club-muin/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-club-muin.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-code-lounge/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-code-lounge.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-idiot-lounge/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-idiot-lounge.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/apgujeong-lounge-dm/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/apgujeong-lounge-dm.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/bucheon-club-paragon/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/bucheon-club-paragon.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/bucheon-gorae/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/bucheon-gorae.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/bucheon-merit/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/bucheon-merit.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/bundang-pongpong/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/bundang-pongpong.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/busan-asiad/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/busan-asiad.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/busan-hoppa-aura/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/busan-hoppa-aura.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/busan-hoppa-ggantappiya/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/busan-hoppa-ggantappiya.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/busan-hoppa-menz/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/busan-hoppa-menz.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/busan-hoppa-star/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/busan-hoppa-star.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/busan-mul/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/busan-mul.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/busan-yeonsan-mul/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/busan-yeonsan-mul.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/cheonan-korea/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/cheonan-korea.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/cheonan-stardom/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/cheonan-stardom.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/cheongdam-club-arzhu/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/cheongdam-club-arzhu.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/cheongdam-h2o/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/cheongdam-h2o.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/cheongju-club-supermoon/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/cheongju-club-supermoon.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/cheongju-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/cheongju-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daegu-babamba/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daegu-babamba.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daegu-hankukgwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daegu-hankukgwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daegu-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daegu-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daegu-hoppa-insta/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daegu-hoppa-insta.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daegu-hoppa-perfect/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daegu-hoppa-perfect.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daegu-hoppa-secret/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daegu-hoppa-secret.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daegu-totoga/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daegu-totoga.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daejeon-bongmyeong/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daejeon-bongmyeong.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daejeon-hankukgwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daejeon-hankukgwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daejeon-hoppa-eclipse/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daejeon-hoppa-eclipse.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daejeon-one/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daejeon-one.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daejeon-seoltang-club/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daejeon-seoltang-club.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/daejeon-seven/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/daejeon-seven.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/doksan-gukbingwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/doksan-gukbingwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-arte/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-arte.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-bamnbam/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-bamnbam.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-face/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-face.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-jack/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-jack.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-laputa/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-laputa.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-miro/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-miro.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-peak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-peak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-race/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-race.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-sound/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-sound.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-club-utopia/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-club-utopia.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-hoppa-benjamin/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-hoppa-benjamin.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-hoppa-blackhole/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-hoppa-blackhole.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-hoppa-boston/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-hoppa-boston.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-hoppa-chicago/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-hoppa-chicago.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-hoppa-misulgwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-hoppa-misulgwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-hoppa-myeongpumgwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-hoppa-myeongpumgwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-hoppa-royal/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-hoppa-royal.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-hoppa-suyobi/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-hoppa-suyobi.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangnam-juliana/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangnam-juliana.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gangseo-night/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gangseo-night.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/geondae-hoppa-w/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/geondae-hoppa-w.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gildong-chance/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gildong-chance.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gimpo-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gimpo-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gimpo-sseom/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gimpo-sseom.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gumi-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gumi-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/guri-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/guri-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gwangju-all/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gwangju-all.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gwangju-cheomdan-empa/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gwangju-cheomdan-empa.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gwangju-hoppa-bisangu/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gwangju-hoppa-bisangu.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gwangju-hoppa-double-u/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gwangju-hoppa-double-u.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gwangju-hoppa-first/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gwangju-hoppa-first.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gwangju-mgm/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gwangju-mgm.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gwangju-sangmu/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gwangju-sangmu.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/gwangju-totobam/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/gwangju-totobam.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/haeundae-goguryeo/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/haeundae-goguryeo.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/haeundae-hoppa-michelin/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/haeundae-hoppa-michelin.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/haeundae-hoppa-shinsegae/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/haeundae-hoppa-shinsegae.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/haeundae-hoppa-velvet/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/haeundae-hoppa-velvet.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/hongdae-club-bermuda/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/hongdae-club-bermuda.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/hongdae-club-dokkaebi/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/hongdae-club-dokkaebi.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/hongdae-club-maid/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/hongdae-club-maid.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/hongdae-club-pacific/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/hongdae-club-pacific.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/hongdae-hoppa-gungjeon/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/hongdae-hoppa-gungjeon.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/hwajeong-hankukgwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/hwajeong-hankukgwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ilsan-club-cj/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ilsan-club-cj.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ilsan-mul/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ilsan-mul.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ilsan-myeongwolgwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ilsan-myeongwolgwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ilsan-room/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ilsan-room.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ilsan-shampoo/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ilsan-shampoo.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/incheon-arabian/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/incheon-arabian.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/incheon-hoppa-edgenam/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/incheon-hoppa-edgenam.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/incheon-hoppa-ttakttaguri/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/incheon-hoppa-ttakttaguri.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/incheon-paradise-city/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/incheon-paradise-city.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/indeokwon-gukbingwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/indeokwon-gukbingwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ingyedong-hoppa-mazinga/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ingyedong-hoppa-mazinga.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/itaewon-club-maid/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/itaewon-club-maid.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/itaewon-club-prism/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/itaewon-club-prism.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/itaewon-club-utopia/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/itaewon-club-utopia.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/itaewon-gaepan-pocha/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/itaewon-gaepan-pocha.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/jamsil-hoppa-w/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/jamsil-hoppa-w.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/jangandong-hoppa-bbangbbang/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/jangandong-hoppa-bbangbbang.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/jangandong-hoppa-cube/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/jangandong-hoppa-cube.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/jangandong-hoppa-flex/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/jangandong-hoppa-flex.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/jeju-hoppa-mgm/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/jeju-hoppa-mgm.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/jeju-hoppa-the-king/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/jeju-hoppa-the-king.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/jeju/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/jeju.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/nowon-cheongchun-pocha/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/nowon-cheongchun-pocha.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/nowon-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/nowon-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/nowon-star/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/nowon-star.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/osan-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/osan-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/paju-yadang-skydome/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/paju-yadang-skydome.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/pyeongtaek-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/pyeongtaek-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/sangbong-hankukgwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/sangbong-hankukgwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/seomyeon-hoppa-aura/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/seomyeon-hoppa-aura.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/seomyeon-hoppa-first/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/seomyeon-hoppa-first.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/seongnam-gukbingwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/seongnam-gukbingwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/seongnam-shampoo/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/seongnam-shampoo.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/seosan-hobak/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/seosan-hobak.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/seoul-banyan-tree/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/seoul-banyan-tree.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/sinlim-grandprix/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/sinlim-grandprix.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/sinlim-hoppa-flirting/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/sinlim-hoppa-flirting.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/sinlim-hoppa-gungjeon/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/sinlim-hoppa-gungjeon.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/sinlim-hoppa-race/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/sinlim-hoppa-race.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/songpa-hoppa-ilgijang/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/songpa-hoppa-ilgijang.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-chancedom/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-chancedom.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-hoppa-aura/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-hoppa-aura.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-hoppa-beast/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-hoppa-beast.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-hoppa-kingsman/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-hoppa-kingsman.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-hoppa-moscow/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-hoppa-moscow.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-hoppa-play/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-hoppa-play.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-hoppa-secret/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-hoppa-secret.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-hoppa-shinsegae/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-hoppa-shinsegae.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suwon-korea/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suwon-korea.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/suyu-shampoo/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/suyu-shampoo.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/uijeongbu-arena/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/uijeongbu-arena.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/uijeongbu-hankukgwan/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/uijeongbu-hankukgwan.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ulsan-champion/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ulsan-champion.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ulsan-hoppa-m-town/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ulsan-hoppa-m-town.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ulsan-hoppa-one/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ulsan-hoppa-one.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ulsan-hoppa-showman/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ulsan-hoppa-showman.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ulsan-hoppa-waltz/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ulsan-hoppa-waltz.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/ulsan-newworld/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/ulsan-newworld.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/yeongdeungpo-hoppa-beat/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/yeongdeungpo-hoppa-beat.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/yeongdeungpo-hoppa-dubai/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/yeongdeungpo-hoppa-dubai.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/yeongdeungpo-hoppa-gungjeon/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/yeongdeungpo-hoppa-gungjeon.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/yeongdeungpo-terminal/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/yeongdeungpo-terminal.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/yongin-sageori-byeolbam/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/yongin-sageori-byeolbam.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/venue/yongsan-dragon-city/</loc>
     <lastmod>2026-04-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <image:image><image:loc>https://dd.nolcool.com/og/yongsan-dragon-city.png</image:loc></image:image></url>
   <url>
     <loc>https://dd.nolcool.com/yojeong/</loc>
     <lastmod>2026-04-05</lastmod>
