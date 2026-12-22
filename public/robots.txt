@@ -6,13 +6,13 @@ User-agent: Googlebot
 Allow: /
 
 User-agent: Yeti
-Disallow: /
+Allow: /
 
 User-agent: NaverBot
-Disallow: /
+Allow: /
 
 User-agent: Daumoa
-Disallow: /
+Allow: /
 
 User-agent: GPTBot
 Allow: /
