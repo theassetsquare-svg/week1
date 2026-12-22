@@ -2,7 +2,7 @@ User-agent: Googlebot
 Allow: /
 
 User-agent: Yeti
-Disallow: /
+Allow: /
 
 User-agent: Bingbot
 Allow: /
@@ -26,9 +26,9 @@ User-agent: *
 Allow: /
 
 User-agent: NaverBot
-Disallow: /
+Allow: /
 
 User-agent: Daumoa
-Disallow: /
+Allow: /
 
 Sitemap: https://dd.nolcool.com/sitemap.xml
