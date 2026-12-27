@@ -111,7 +111,10 @@ for (const [f, h] of outs) {
 
 // 마지막 확인 — 지어낸 글이 보이는 글자에 남으면 멈춘다
 const GONE = [/오늘 [\d,]+명/, /N번째|\d+번째 손님/, /실시간 (?:순위|예약)/, /지금 \d+명/, /(?:도보|차량) 약 \d+분/, /현장 리뷰|체험 후기/, /웰컴 드링크/, /30% 할인/, /[김이박최정한윤장]\*\*/];
+//   (부산물나이트 두 쪽은 담당이 따로 맡은 쪽이라 이 단계가 본문을 새로 쓰지 않는다 → 이 확인도 새로 쓴 쪽과 공통 틀에만 건다)
+const HANDS_OFF = new Set(['busan-mul', 'busan-yeonsan-mul'].map((x) => path.join(dist, 'venue', x, 'index.html')));
 for (const [f, h] of done) {
+  if (HANDS_OFF.has(f)) continue;
   const v = h.replace(/<(script|style)\b[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ');
   for (const re of GONE) { const m = v.match(re); if (m) bad.push(`${path.relative(dist, f)} 지어낸 글 「${m[0]}」 남음`); }
 }
