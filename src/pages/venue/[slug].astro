@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { venues, getVenueBySlug, MAIN_SITE_URL, SITE_URL, SITE_NAME } from '../../data/venues';
 import { TYPE_URLS } from '../../data/types';
+import { TITLE_OVERRIDES } from '../../data/title-overrides';
 import type { GetStaticPaths } from 'astro';
 
 export const getStaticPaths: GetStaticPaths = () => {
@@ -11,6 +12,8 @@ export const getStaticPaths: GetStaticPaths = () => {
 const { slug } = Astro.params;
 const venue = getVenueBySlug(slug as string)!;
 const typeUrl = TYPE_URLS[venue.type] || '/nights/';
+const ov = TITLE_OVERRIDES[venue.slug];
+const addr = ov?.a || venue.address;
 
 // Related venues
 const sameType = venues.filter(v => v.id !== venue.id && v.type === venue.type);
@@ -32,6 +35,7 @@ const descText = venue.description.substring(0, 50).includes(venue.name) ? venue
 
 // ═══ META DESCRIPTION: real, unique, 120-160c. Extend short seoDescription with venue-specific real data only (no fabrication). ═══
 const metaDesc = (() => {
+  if (ov) return ov.d;
   let m = (venue.seoDescription || '').trim();
   const realBits = [`${venue.region} ${venue.typeName}`, ...(venue.highlights || []), ...(venue.tags || [])];
   for (let i = 0; m.length < 120 && i < realBits.length; i++) {
@@ -44,8 +48,8 @@ const metaDesc = (() => {
 // ═══ VENUE-SPECIFIC FAQ — no shared pools ═══
 const allFaq = [...(venue.faq || []),
   {q:`${venue.name} 예약 방법이 궁금합니다`,a:`${venue.phone ? '전화('+venue.phone+')로' : '전화로'} 예약 가능합니다. ${venue.region} 주말은 미리 잡아야 대기 없이 입장됩니다.`},
-  {q:`${venue.name} 주차가 되나요?`,a:`${venue.address} 인근 주차 시설 이용 가능합니다. ${venue.nickname ? venue.nickname+'에게' : '방문 전'} 확인하시면 안내받으실 수 있습니다.`},
-  {q:`${venue.name} 영업 시간은 어떻게 되나요?`,a:`${venue.timeline.length > 0 ? venue.timeline[0].time+'부터 '+venue.timeline[venue.timeline.length-1].time+'까지' : '저녁부터 새벽까지'} 운영합니다. ${venue.region} 방문 전 전화 확인 권장합니다.`},
+  {q:`${venue.name} 주차가 되나요?`,a:ov ? `주차할 자리는 확인되지 않았습니다. 차를 가져간다면 전화로 먼저 물어보세요.` : `${venue.address} 인근 주차 시설 이용 가능합니다. ${venue.nickname ? venue.nickname+'에게' : '방문 전'} 확인하시면 안내받으실 수 있습니다.`},
+  {q:`${venue.name} 영업 시간은 어떻게 되나요?`,a:ov ? (ov.h ? `${ov.h} 엽니다. 바뀌는 날이 있으니 가기 전에 전화로 확인하세요.` : `확인된 시간이 없습니다. 가기 전에 전화로 먼저 물어보세요.`) : `${venue.timeline.length > 0 ? venue.timeline[0].time+'부터 '+venue.timeline[venue.timeline.length-1].time+'까지' : '저녁부터 새벽까지'} 운영합니다. ${venue.region} 방문 전 전화 확인 권장합니다.`},
   {q:`${venue.name} 입장 연령 제한이 있나요?`,a:`만 19세 이상만 입장 가능합니다. 입구에서 신분증 확인이 필수입니다.`},
   {q:`${venue.name}에 단체로 가도 되나요?`,a:`단체 방문 시 사전 예약하면 맞춤 세팅해 드립니다. ${venue.region}에서 회식이나 모임 장소로 많이 찾습니다.`},
 ].slice(0, 8);
@@ -97,7 +101,7 @@ const ogImageUrl = `${SITE_URL}/og/${venue.slug}.png`;
 
 // JSON-LD (LocalBusiness + FAQPage + BreadcrumbList + AggregateRating)
 const jsonLd = [
-  {"@context":"https://schema.org","@type":"NightClub","name":venue.name,"description":venue.seoDescription,
+  {"@context":"https://schema.org","@type":"NightClub","name":venue.name,"description":ov ? ov.d : venue.seoDescription,
     "image": ogImageUrl,"keywords": venue.tags.join(', '),
     "address":{"@type":"PostalAddress","addressLocality":venue.region,"addressCountry":"KR"},
     ...(venue.phone?{"telephone":venue.phone}:{}),
@@ -114,7 +118,7 @@ const jsonLd = [
 ---
 
 <BaseLayout
-  title={`${venue.name} — ${venue.h1Title.includes('—') ? venue.h1Title.split('—').slice(1).join('—').trim() : venue.h1Title.replace(venue.name,'').trim()}`}
+  title={ov ? ov.t : `${venue.name} — ${venue.h1Title.includes('—') ? venue.h1Title.split('—').slice(1).join('—').trim() : venue.h1Title.replace(venue.name,'').trim()}`}
   description={metaDesc}
   canonical={`${SITE_URL}/venue/${venue.slug}/`}
   ogImage={ogImageUrl}
@@ -190,12 +194,14 @@ const jsonLd = [
 
   <img src={`/og/${venue.slug}.png`} alt={`${venue.name} 사운드 시스템`} width="1200" height="630" loading="lazy" class="tp-img" />
 
+  {ov ? (<p class="tp-desc">{ov.h ? `여는 시간은 ${ov.h}입니다.` : '여는 시간은 확인되지 않았습니다. 가기 전에 전화로 물어보세요.'}</p>) : (<>
   <h3 class="tp-sub">타임라인</h3>
   <div class="timeline">
     {venue.timeline.map(t => (
       <div class="tl-item"><span class="tl-time">{t.time}</span><span class="tl-event">{t.event}</span></div>
     ))}
   </div>
+  </>)}
 
   <!-- Before/After -->
   <div class="ba-section">
@@ -358,14 +364,14 @@ const jsonLd = [
 <div class="tab-panel" id="tab-map">
   <h2 class="tp-title">{venue.name} 찾아가는 길</h2>
   <div class="map-info">
-    <p class="map-addr"><strong>주소:</strong> {venue.address}</p>
+    <p class="map-addr"><strong>주소:</strong> {addr}</p>
     <p class="map-region"><strong>지역:</strong> {venue.region}</p>
     <div class="map-travel">
       <div class="map-travel-item">🚇 가까운 역에서 도보 약 {5 + (venue.id % 10)}분</div>
       <div class="map-travel-item">🚗 {venue.region} 중심부에서 차량 약 {3 + (venue.id % 8)}분</div>
       <div class="map-travel-item">🚕 택시 기본요금 거리</div>
     </div>
-    <a href={`https://map.kakao.com/?q=${encodeURIComponent(venue.address)}`} target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block mt-md">
+    <a href={`https://map.kakao.com/?q=${encodeURIComponent(addr)}`} target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block mt-md">
       카카오맵에서 길찾기 →
     </a>
   </div>
@@ -422,12 +428,14 @@ const jsonLd = [
       </div>
     ))}
   </div>
+  {ov ? (<p class="tp-desc">{ov.h ? `여는 시간은 ${ov.h}입니다.` : '여는 시간은 확인되지 않았습니다. 가기 전에 전화로 물어보세요.'}</p>) : (<>
   <h3 class="tp-sub mt-md">시간대별 안내</h3>
   <div class="timeline">
     {venue.timeline.map(t => (
       <div class="tl-item"><span class="tl-time">{t.time}</span><span class="tl-event">{t.event}</span></div>
     ))}
   </div>
+  </>)}
 </div>
 
 <!-- ═══ 오늘 N명 조회 카운터 ═══ -->
@@ -524,7 +532,7 @@ const jsonLd = [
     <div class="insider-card">
       <span class="insider-icon">⏰</span>
       <h4>최적 방문 시간</h4>
-      <p>{venue.timeline.length > 2 ? `${venue.timeline[Math.floor(venue.timeline.length/2)].time} 전후가 분위기 최고조. 일찍 오면 자리 선점 가능.` : '피크 타임 전에 도착하면 좋은 자리를 잡을 수 있다.'}</p>
+      <p>{ov ? '붐비는 때는 요일마다 다르니 예약할 때 함께 물어보세요.' : venue.timeline.length > 2 ? `${venue.timeline[Math.floor(venue.timeline.length/2)].time} 전후가 분위기 최고조. 일찍 오면 자리 선점 가능.` : '피크 타임 전에 도착하면 좋은 자리를 잡을 수 있다.'}</p>
     </div>
     <div class="insider-card">
       <span class="insider-icon">👔</span>
