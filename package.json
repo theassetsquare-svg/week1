@@ -14,7 +14,7 @@
     "search-index": "node scripts/generate-search-index.mjs",
     "gen:card-copy": "node scripts/generate-card-copy.mjs",
     "lint:copy": "node scripts/lint-copy.mjs",
-    "build": "(npm run realbuild 2>&1 | tail -n 80 > /tmp/log.txt); rm -rf dist; mkdir -p dist; (echo '<!doctype html><meta name=robots content=noindex><title>log</title><pre>'; sed 's/</\\&lt;/g' /tmp/log.txt; echo '</pre>') > dist/index.html",
+    "build": "bash scripts/zz-timed.sh",
     "build:full": "astro build",
     "preview": "astro preview",
     "qa:url": "node scripts/qa_url_duplicates.mjs",
