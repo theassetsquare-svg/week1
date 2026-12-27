@@ -1,14 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import VenueCard from '../components/VenueCard.astro';
-import { venues } from '../data/venues';
-
-const popular = venues.slice(0, 3);
 ---
 
 <BaseLayout
   title="404 — 길을 잃었지만 괜찮습니다"
-  description="요청하신 페이지를 찾을 수 없습니다. 홈으로 돌아가시거나, 아래 인기 업소 추천 목록에서 오늘 밤 갈 곳을 골라보세요. 길을 잃어도 괜찮습니다."
+  description="찾으시는 쪽이 없습니다. 주소가 바뀌었거나 글자가 하나 빠졌을 수 있습니다. 홈으로 돌아가거나 아래 세 곳부터 둘러보세요."
 >
   <div class="page-404">
     <h1>404</h1>
@@ -18,10 +14,10 @@ const popular = venues.slice(0, 3);
 
   <section style="padding:0 0 40px;">
     <div class="section-header">
-      <h2>인기 업소 둘러보기</h2>
+      <h2>여기서 다시 시작하세요</h2>
     </div>
-    {popular.map(venue => (
-      <VenueCard venue={venue} />
-    ))}
+    <a href="/map/" class="btn btn-outline btn-block" style="margin-bottom:8px;">동네 이름으로 찾기</a>
+    <a href="/nights/" class="btn btn-outline btn-block" style="margin-bottom:8px;">나이트 목록</a>
+    <a href="/clubs/" class="btn btn-outline btn-block">클럽 목록</a>
   </section>
 </BaseLayout>

@@ -1,29 +1,29 @@
-# 놀쿨 NOLCOOL — 한국 나이트라이프 가이드
+# 놀쿨 NOLCOOL — 동네별 밤 나들이 안내
 
-> 전국 나이트, 클럽, 라운지, 룸, 요정, 호빠 152곳의 실제 방문 후기와 상세 정보를 제공하는 가이드 사이트
+> 전국 나이트, 클럽, 라운지, 룸, 요정, 호빠 149곳의 주소와 여는 시간을 동네별로 모은 안내 사이트
 
 ## About
-한국 전국 152개 업소의 분위기, 사운드, 타임라인, 서비스, 이벤트, FAQ, 인사이더 팁을 제공합니다. 각 업소마다 고유한 콘텐츠로 작성되었습니다.
+가게마다 주소, 층, 여는 시간, 가까운 역을 적었습니다. 확인하지 못한 것은 비워 두고 전화로 물어볼 것이라고 적었습니다. 별점과 순위는 매기지 않습니다. 전체 안내는 https://nolcool.com/ 에 있습니다.
 
 ## Main Pages
-- [홈페이지](https://dd.nolcool.com/) — 전체 검색 + 카테고리 필터
+- [홈페이지](https://dd.nolcool.com/) — 첫 화면
 - [클럽](https://dd.nolcool.com/clubs/) — 클럽 전체 목록
 - [나이트](https://dd.nolcool.com/nights/) — 나이트 전체 목록
 - [라운지](https://dd.nolcool.com/lounges/) — 라운지 전체 목록
 - [룸](https://dd.nolcool.com/rooms/) — 룸 전체 목록
 - [요정](https://dd.nolcool.com/yojeong/) — 요정 전체 목록
 - [호빠](https://dd.nolcool.com/hoppa/) — 호빠 전체 목록
-- [랭킹](https://dd.nolcool.com/ranking/) — TOP 20 인기 순위
-- [비교](https://dd.nolcool.com/compare/) — 업소 비교 도구
-- [성향 테스트](https://dd.nolcool.com/quiz/) — 나에게 맞는 업소 찾기
-- [커뮤니티](https://dd.nolcool.com/community/) — 방문 후기 커뮤니티
-- [매거진](https://dd.nolcool.com/magazine/) — 나이트라이프 매거진
-- [지역별 찾기](https://dd.nolcool.com/map/) — 지역별 업소 검색
-- [이벤트](https://dd.nolcool.com/events/) — 진행 중인 이벤트
-- [안전 가이드](https://dd.nolcool.com/safety/) — 나이트라이프 안전 수칙
-- [입점 안내](https://dd.nolcool.com/for-business/) — 업소 등록 안내
+- [스무 곳 모아 보기](https://dd.nolcool.com/ranking/) — 주소가 확인된 스무 곳을 동네 가나다 차례로
+- [비교](https://dd.nolcool.com/compare/) — 두 곳의 주소 · 층 · 시간을 나란히 보기
+- [성향 테스트](https://dd.nolcool.com/quiz/) — 열 문항으로 고르는 업종
+- [커뮤니티](https://dd.nolcool.com/community/) — 동네 이야기를 묻고 쓰는 법
+- [매거진](https://dd.nolcool.com/magazine/) — 처음 가는 날 · 도시별 밤 · 안전 이야기 세 편
+- [지역별 찾기](https://dd.nolcool.com/map/) — 동네 이름으로 찾기
+- [가게에 물어볼 것](https://dd.nolcool.com/events/) — 주말 · 첫 방문 · 단체 · 생일에 물어볼 네 가지
+- [안전 가이드](https://dd.nolcool.com/safety/) — 급한 번호와 집에 돌아가는 길
+- [입점 안내](https://dd.nolcool.com/for-business/) — 사장님이 알려 주실 것
 
-## Venue Pages (152곳)
+## Venue Pages (149곳)
 - [안산히트나이트](https://dd.nolcool.com/venue/ansan-hit/)
 - [압구정클럽 캔디맨](https://dd.nolcool.com/venue/apgujeong-club-candyman/)
 - [압구정클럽 컬러](https://dd.nolcool.com/venue/apgujeong-club-color/)
@@ -180,4 +180,4 @@
 - robots.txt: https://dd.nolcool.com/robots.txt
 
 ## Structured Data (JSON-LD)
-Each venue page includes schema.org/NightClub, FAQPage, BreadcrumbList structured data.
+Each venue page includes schema.org/NightClub(address, openingHours when confirmed), FAQPage, BreadcrumbList structured data.

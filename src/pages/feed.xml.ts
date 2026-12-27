@@ -1,12 +1,13 @@
 import type { APIRoute } from 'astro';
 import { venues, SITE_URL, SITE_NAME, SLOGAN } from '../data/venues';
+import { TITLE_OVERRIDES } from '../data/title-overrides';
 
 export const GET: APIRoute = () => {
-  const items = venues.slice(0, 20).map(v => `
+  const items = venues.filter(v => TITLE_OVERRIDES[v.slug]).slice(0, 20).map(v => `
     <item>
-      <title>${escapeXml(v.name)}</title>
+      <title>${escapeXml(TITLE_OVERRIDES[v.slug].t)}</title>
       <link>${SITE_URL}/venue/${v.slug}/</link>
-      <description>${escapeXml(v.shortDesc)}</description>
+      <description>${escapeXml(TITLE_OVERRIDES[v.slug].d)}</description>
       <guid>${SITE_URL}/venue/${v.slug}/</guid>
     </item>`).join('');
 

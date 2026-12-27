@@ -3,15 +3,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { venues, MAIN_SITE_URL, SITE_URL } from '../data/venues';
 
 const typeResults = {
-  club: { name: '파티 애니멀', icon: '🎵', desc: '강렬한 비트와 에너지 넘치는 공간을 좋아하는 당신. EDM과 힙합이 울려퍼지는 댄스 플로어가 기다리고 있어요.', type: 'club' },
-  night: { name: '소셜 나비', icon: '🌙', desc: '사람들과 어울리는 걸 즐기는 당신. 부킹 문화의 중심에서 새로운 인연을 만나보세요.', type: 'night' },
-  lounge: { name: '감성 탐험가', icon: '🍸', desc: '조용하고 분위기 있는 공간에서 대화를 즐기는 당신. 시그니처 칵테일과 재즈가 어울려요.', type: 'lounge' },
-  room: { name: '프라이빗 킹', icon: '🚪', desc: '소수의 사람들과 편하게 즐기는 게 좋은 당신. 문 닫으면 우리만의 세상, 그게 딱 맞는 타입입니다.', type: 'room' },
-  yojeong: { name: '전통 마니아', icon: '🏮', desc: '격식 있고 품격 있는 자리를 좋아하는 당신. 한정식과 국악이 어우러지는 전통의 공간이 딱이에요.', type: 'yojeong' },
-  hoppa: { name: '엔터테이너', icon: '🎭', desc: '퍼포먼스와 즐거움을 원하는 당신. 프로 선수들의 매직쇼와 서비스가 기다리고 있어요.', type: 'hoppa' },
+  club: { name: '클럽 쪽', icon: '🎵', desc: '크게 울리는 음악과 서서 노는 자리가 맞습니다. 편한 신발을 신고 가방은 작은 것으로 고르세요.', type: 'club' },
+  night: { name: '나이트 쪽', icon: '🌙', desc: '앉아서 쉬다가 아는 노래가 나오면 일어나는 자리가 맞습니다. 집에서 가까운 동네부터 보세요.', type: 'night' },
+  lounge: { name: '라운지 쪽', icon: '🍸', desc: '큰 소리보다 이야기가 먼저인 자리가 맞습니다. 문을 연 직후가 가장 조용합니다.', type: 'lounge' },
+  room: { name: '룸 쪽', icon: '🚪', desc: '문을 닫고 일행끼리 앉는 자리가 맞습니다. 몇 명인지 먼저 세고 전화하세요.', type: 'room' },
+  yojeong: { name: '요정 쪽', icon: '🏮', desc: '상을 받고 천천히 이야기하는 자리가 맞습니다. 어른을 모시는 날에 어울립니다.', type: 'yojeong' },
+  hoppa: { name: '호빠 쪽', icon: '🎭', desc: '말을 걸어 주는 사람이 있는 자리가 맞습니다. 앉기 전에 무엇이 얼마인지 먼저 물어보세요.', type: 'hoppa' },
 };
 
-const jsonLd = { "@context": "https://schema.org", "@type": "WebPage", "name": "나이트라이프 성향 테스트", "url": `${SITE_URL}/quiz/` };
+const jsonLd = { "@context": "https://schema.org", "@type": "WebPage", "name": "열 문항 밤거리 테스트", "url": `${SITE_URL}/quiz/` };
 ---
 
 <BaseLayout
@@ -22,8 +22,8 @@ const jsonLd = { "@context": "https://schema.org", "@type": "WebPage", "name": "
 >
 
 <div class="listing-header">
-  <h1>나에게 맞는 곳은?</h1>
-  <p class="listing-desc">10문항 성향 테스트. 3분이면 당신에게 딱 맞는 곳을 찾아드려요.</p>
+  <h1>클럽일까 나이트일까, 열 문항 밤거리 테스트</h1>
+  <p class="listing-desc">열 번만 고르면 나와 가까운 업종 하나가 나옵니다. 재미로 보고, 일행과 답을 견줘 보세요.</p>
 </div>
 
 <div id="quizContainer" style="max-width:480px;margin:0 auto;padding:0 16px;">
@@ -46,10 +46,10 @@ const jsonLd = { "@context": "https://schema.org", "@type": "WebPage", "name": "
     { q: '옷을 고른다면?', a: [{ t: '트렌디하고 화려하게', v: 'club' }, { t: '깔끔한 스마트 캐주얼', v: 'night' }, { t: '격식 있는 정장', v: 'yojeong' }] },
     { q: '음악 취향은?', a: [{ t: 'EDM, 힙합, 강렬한 비트', v: 'club' }, { t: '트로트, K-POP 리믹스', v: 'night' }, { t: '재즈, 보사노바, 소울', v: 'lounge' }] },
     { q: '프라이버시는?', a: [{ t: '사람 많은 게 좋아', v: 'club' }, { t: '적당히 프라이빗하면 좋겠어', v: 'room' }, { t: '완전 독립된 공간이 필요해', v: 'room' }] },
-    { q: '예산은?', a: [{ t: '가성비가 중요해', v: 'night' }, { t: '적당한 수준', v: 'club' }, { t: '품격에 투자할 준비 됐어', v: 'yojeong' }] },
+    { q: '예산은?', a: [{ t: '가성비가 중요해', v: 'night' }, { t: '적당한 수준', v: 'club' }, { t: '한 번을 제대로 쓰고 싶어', v: 'yojeong' }] },
     { q: '분위기는?', a: [{ t: '에너지 넘치고 시끄럽게', v: 'club' }, { t: '활기차면서도 대화 가능하게', v: 'night' }, { t: '고급스럽고 조용하게', v: 'lounge' }] },
-    { q: '퍼포먼스를 좋아하나요?', a: [{ t: 'DJ 라이브가 최고', v: 'club' }, { t: '매직쇼나 엔터테인먼트', v: 'hoppa' }, { t: '국악 라이브 공연', v: 'yojeong' }] },
-    { q: '같이 가는 사람은?', a: [{ t: '친구들과 파티', v: 'club' }, { t: '비즈니스 접대', v: 'room' }, { t: '소개팅이나 모임', v: 'night' }] },
+    { q: '퍼포먼스를 좋아하나요?', a: [{ t: 'DJ 라이브가 최고', v: 'club' }, { t: '옆에서 말을 걸어 주는 사람', v: 'hoppa' }, { t: '조용한 국악', v: 'yojeong' }] },
+    { q: '같이 가는 사람은?', a: [{ t: '친구들과 파티', v: 'club' }, { t: '회사 손님', v: 'room' }, { t: '소개팅이나 모임', v: 'night' }] },
     { q: '시간대는?', a: [{ t: '밤 11시 이후 본격적으로', v: 'club' }, { t: '저녁 8시부터 여유롭게', v: 'night' }, { t: '저녁 식사부터 시작', v: 'yojeong' }] },
   ];
 
@@ -87,9 +87,9 @@ const jsonLd = { "@context": "https://schema.org", "@type": "WebPage", "name": "
     rd.style.display = 'block';
     rd.innerHTML = '<div style="text-align:center;padding:32px 0;">' +
       '<div style="font-size:48px;margin-bottom:16px;">' + r.icon + '</div>' +
-      '<h2 style="font-size:24px;margin-bottom:8px;">당신은 <span style="color:var(--accent);">' + r.name + '</span></h2>' +
+      '<h2 style="font-size:24px;margin-bottom:8px;">답을 모아 보니 <span style="color:var(--accent);">' + r.name + '</span></h2>' +
       '<p style="font-size:16px;color:var(--text-secondary);line-height:1.7;margin-bottom:24px;">' + r.desc + '</p>' +
-      '<a href="/' + r.type + 's/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" style="margin-bottom:12px;">맞는 곳 보러가기 →</a>' +
+      '<a href="/' + (r.type === 'yojeong' || r.type === 'hoppa' ? r.type : r.type === 'lounge' ? 'lounges' : r.type + 's') + '/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" style="margin-bottom:12px;">맞는 곳 보러가기 →</a>' +
       '<button onclick="location.reload()" class="btn btn-outline btn-block">다시 테스트하기</button>' +
       '</div>';
   }
