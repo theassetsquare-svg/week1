@@ -23,7 +23,7 @@ function findHtmlFiles(dir, base = '') {
 }
 
 const urls = findHtmlFiles(distDir);
-const today = new Date().toISOString().split('T')[0];
+const today = '2026-12-27'; // 글을 마지막으로 고친 날. 올릴 때마다 오늘로 적지 않는다(구글 사이트맵 안내). 글을 고치면 이 날짜도 고친다
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">

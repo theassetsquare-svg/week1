@@ -22,12 +22,11 @@ for (const d of 쪽들) {
 }
 let sm = readFileSync('dist/sitemap.xml', 'utf8');
 sm = sm.replace(/<url>(?:(?!<\/url>).)*-\d+\/<\/loc>(?:(?!<\/url>).)*<\/url>/gs, '');
-const 오늘 = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 let 더함 = 0;
 for (const d of 대표들) {
   const loc = `${HOST}/${d}/`;
   if (sm.includes(`<loc>${loc}</loc>`)) continue;
-  sm = sm.replace('</urlset>', `  <url><loc>${loc}</loc><lastmod>${오늘}</lastmod></url>\n</urlset>`); 더함++;
+  sm = sm.replace('</urlset>', `  <url><loc>${loc}</loc></url>\n</urlset>`); 더함++;
 }
 writeFileSync('dist/sitemap.xml', sm);
 console.log(`[dedicated-home] 홈 교체 · 사이트맵 +${더함} (쪽 ${쪽들.length} · 대표 ${[...대표들].join(',')})`);
